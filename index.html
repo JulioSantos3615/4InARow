@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title></title>
+        <link rel="shortcut icon" href="">
+		<meta charset="UTF-8">
+		<script src="https://kit.fontawesome.com/390ddb5dac.js" crossorigin="anonymous"></script>
+		<script type="text/javascript" src="script.js" defer></script>
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+        <h2>4 In A Row</h2>
+		<div class="board">
+			<div class="column" onclick="input(0)">
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place next"></button>
+			</div>
+			<div class="column" onclick="input(1)">
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place next"></button>
+			</div>
+			<div class="column" onclick="input(2)">
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place next"></button>
+			</div>
+			<div class="column" onclick="input(3)">
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place next"></button>
+			</div>
+			<div class="column" onclick="input(4)">
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place next"></button>
+			</div>
+			<div class="column" onclick="input(5)">
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place next"></button>
+			</div>
+			<div class="column" onclick="input(6)">
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place"></button>
+				<button class="place next"></button>
+			</div>
+		</div>
+        <button class="btn" onclick="clear_()">Play Again <i class="fa-solid fa-rotate-right"></i></button>
+        <div class="winner">
+        	<h2 id="tit"><i class="fa-solid fa-circle"></i><i class="fa-solid fa-circle"></i></h2>
+        	<button class="btn b" onclick="show(0, 0);">Continue</button>
+        </div>
+	</body>
+</html>
