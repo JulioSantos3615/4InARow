@@ -20,7 +20,7 @@ Contexto: Projeto Pessoal
 ## Como Executar
 1. Transferir Projeto
 2. Abrir ficheiro HTML
-  2.1. SingleFile/4InARow.html
-- versão single file (único ficheiro necessário)
-2.2. index.html
-- versão dependente de (script.js e style.css)
+   1. SingleFile/4InARow.html
+      - versão single file (único ficheiro necessário)
+   2. index.html
+      - versão dependente de (script.js e style.css)
