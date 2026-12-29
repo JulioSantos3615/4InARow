@@ -29,7 +29,10 @@ Contexto: Projeto Pessoal
 ## Imagens
 - Vermelho Ganha
 <img width="1547" height="941" alt="image" src="https://github.com/user-attachments/assets/f6a5f6fd-f7fd-4b88-8d57-08623162426f" />
+
 - Empate
 <img width="1548" height="940" alt="image" src="https://github.com/user-attachments/assets/bfbd7996-82c7-42fe-a33f-aeee68d41e05" />
+
+
 - Amarelo Ganha
 <img width="1544" height="939" alt="image" src="https://github.com/user-attachments/assets/78aa3087-273c-4ed4-a209-017fb02abd47" />
