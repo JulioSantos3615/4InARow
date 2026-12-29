@@ -3,9 +3,9 @@
 Jogo tradicional de 4 em linha em HTML, CSS e JavaScript.
 2 jogadores locais, sem dependência de backend.
 
-Contexto: Projeto Pessoal
-
 <img width="1553" height="948" alt="image" src="https://github.com/user-attachments/assets/1c721fd3-fa9f-45b5-8267-e12fa4906e15" />
+
+Contexto: Projeto Pessoal
 
 ## Funcionalidades
 - **Funcionalidade 1:** Fazer jogada vez à vez, colocar moeda vermelha (jogador 1) e colocar moeda amarela (jogador 2).
@@ -25,3 +25,11 @@ Contexto: Projeto Pessoal
       - versão single file (único ficheiro necessário)
    - index.html
       - versão dependente de (script.js e style.css)
+
+## Imagens
+- Vermelho Ganha
+<img width="1547" height="941" alt="image" src="https://github.com/user-attachments/assets/f6a5f6fd-f7fd-4b88-8d57-08623162426f" />
+- Empate
+<img width="1548" height="940" alt="image" src="https://github.com/user-attachments/assets/bfbd7996-82c7-42fe-a33f-aeee68d41e05" />
+- Amarelo Ganha
+<img width="1544" height="939" alt="image" src="https://github.com/user-attachments/assets/78aa3087-273c-4ed4-a209-017fb02abd47" />
