@@ -7,6 +7,7 @@ Jogo tradicional de 4 em linha em HTML, CSS e JavaScript.
 
 Contexto: Projeto Pessoal
 
+
 ## Funcionalidades
 - **Funcionalidade 1:** Fazer jogada vez à vez, colocar moeda vermelha (jogador 1) e colocar moeda amarela (jogador 2).
 - **Funcionalidade 2:** Mostrar painel de vencedor (1 ou 2) ou empate.
@@ -35,7 +36,6 @@ Contexto: Projeto Pessoal
 
 - Empate
 <img width="1548" height="940" alt="image" src="https://github.com/user-attachments/assets/bfbd7996-82c7-42fe-a33f-aeee68d41e05" />
-
 
 - Amarelo Ganha
 <img width="1544" height="939" alt="image" src="https://github.com/user-attachments/assets/78aa3087-273c-4ed4-a209-017fb02abd47" />
