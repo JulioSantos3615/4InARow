@@ -3,7 +3,10 @@
 Jogo tradicional de 4 em linha em HTML, CSS e JavaScript.
 2 jogadores locais, sem dependência de backend.
 
-<img width="1553" height="948" alt="image" src="https://github.com/user-attachments/assets/1c721fd3-fa9f-45b5-8267-e12fa4906e15" />
+<figure>
+   <img width="1553" height="948" alt="Imagem da Grelha do 4 em linha (6x7)" src="https://github.com/user-attachments/assets/1c721fd3-fa9f-45b5-8267-e12fa4906e15" />
+  <figcaption><i><b>Figura 1</b> - Grelha do 4 em linha (6x7)</i></figcaption>
+</figure><br><br>
 
 Contexto: Projeto Pessoal
 
@@ -29,7 +32,10 @@ Contexto: Projeto Pessoal
 
 ## Imagens
 - Colocação de Moeda
-<img width="1547" height="942" alt="image" src="https://github.com/user-attachments/assets/9f511264-e6a2-4672-ae0b-30b5121f4807" />
+<figure>   
+   <img width="1547" height="942" alt="Imagem de Colocação de Moeda" src="https://github.com/user-attachments/assets/9f511264-e6a2-4672-ae0b-30b5121f4807" />
+   <figcaption><i><b>Figura 2</b> - Colocação de Moeda</i></figcaption>
+</figure><br><br>
 
 - Vermelho Ganha
 <img width="1547" height="941" alt="image" src="https://github.com/user-attachments/assets/f6a5f6fd-f7fd-4b88-8d57-08623162426f" />
