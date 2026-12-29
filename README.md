@@ -31,17 +31,22 @@ Contexto: Projeto Pessoal
       - versão dependente de (script.js e style.css)
 
 ## Imagens
-- Colocação de Moeda
-<figure>   
+<figure>
    <img width="1547" height="942" alt="Imagem de Colocação de Moeda" src="https://github.com/user-attachments/assets/9f511264-e6a2-4672-ae0b-30b5121f4807" />
    <figcaption><i><b>Figura 2</b> - Colocação de Moeda</i></figcaption>
 </figure><br><br>
 
-- Vermelho Ganha
-<img width="1547" height="941" alt="image" src="https://github.com/user-attachments/assets/f6a5f6fd-f7fd-4b88-8d57-08623162426f" />
+<figure>   
+   <img width="1547" height="941" alt="Imagem de Vermelho a Ganhar" src="https://github.com/user-attachments/assets/f6a5f6fd-f7fd-4b88-8d57-08623162426f" />
+   <figcaption><i><b>Figura 3</b> - Vermelho Ganha</i></figcaption>
+</figure><br><br>
 
-- Empate
-<img width="1548" height="940" alt="image" src="https://github.com/user-attachments/assets/bfbd7996-82c7-42fe-a33f-aeee68d41e05" />
+<figure>   
+   <img width="1548" height="940" alt="Imagem de Empate" src="https://github.com/user-attachments/assets/bfbd7996-82c7-42fe-a33f-aeee68d41e05" />
+   <figcaption><i><b>Figura 4</b> - Empate</i></figcaption>
+</figure><br><br>
 
-- Amarelo Ganha
-<img width="1544" height="939" alt="image" src="https://github.com/user-attachments/assets/78aa3087-273c-4ed4-a209-017fb02abd47" />
+<figure>   
+   <img width="1544" height="939" alt="Imagem de Amarelo a Ganhar" src="https://github.com/user-attachments/assets/78aa3087-273c-4ed4-a209-017fb02abd47" />
+   <figcaption><i><b>Figura 5</b> - Amarelo Ganha</i></figcaption>
+</figure><br><br>
