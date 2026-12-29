@@ -3,13 +3,13 @@
 Jogo tradicional de 4 em linha em HTML, CSS e JavaScript.
 2 jogadores locais, sem dependência de backend.
 
+> **Contexto:** Projeto Pessoal.
+---
+
 <figure>
    <img width="1553" height="948" alt="Imagem da Grelha do 4 em linha (6x7)" src="https://github.com/user-attachments/assets/1c721fd3-fa9f-45b5-8267-e12fa4906e15" />
   <figcaption><i><b>Figura 1</b> - Grelha do 4 em linha (6x7)</i></figcaption>
 </figure><br><br>
-
-Contexto: Projeto Pessoal
-
 
 ## Funcionalidades
 - **Funcionalidade 1:** Fazer jogada vez à vez, colocar moeda vermelha (jogador 1) e colocar moeda amarela (jogador 2).
