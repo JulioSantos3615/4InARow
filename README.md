@@ -27,6 +27,9 @@ Contexto: Projeto Pessoal
       - versão dependente de (script.js e style.css)
 
 ## Imagens
+- Colocação de Moeda
+<img width="1547" height="942" alt="image" src="https://github.com/user-attachments/assets/9f511264-e6a2-4672-ae0b-30b5121f4807" />
+
 - Vermelho Ganha
 <img width="1547" height="941" alt="image" src="https://github.com/user-attachments/assets/f6a5f6fd-f7fd-4b88-8d57-08623162426f" />
 
