@@ -5,6 +5,7 @@ Jogo tradicional de 4 em linha em HTML, CSS e JavaScript.
 
 Contexto: Projeto Pessoal
 
+<img width="1553" height="948" alt="image" src="https://github.com/user-attachments/assets/1c721fd3-fa9f-45b5-8267-e12fa4906e15" />
 
 ## Funcionalidades
 - **Funcionalidade 1:** Fazer jogada vez à vez, colocar moeda vermelha (jogador 1) e colocar moeda amarela (jogador 2).
